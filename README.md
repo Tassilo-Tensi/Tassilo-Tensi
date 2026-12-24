@@ -93,6 +93,13 @@ Functional testing was performed by the supervising lecturer.
 - Distribution network modeling
 - Power flow analysis using pandapower and Jupyter Notebook
 
+### Signals and Systems – Python Applications
+
+- Mathematical modeling of signals and systems
+- Computational analysis using Python
+- Visualization of signals and system behavior
+- Application of theoretical engineering methods
+
 ### DC/DC Converter Simulation
 
 - Buck converter
