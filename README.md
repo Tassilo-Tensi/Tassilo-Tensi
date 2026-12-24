@@ -1,6 +1,6 @@
 # Tassilo Tensi
 
-**Automation Engineering Student | Renewable Energy Systems |
+**Electrical Engineering Student | Renewable Energy Systems |
 Industrial Automation | Industrial IoT**
 
 TH Köln – University of Applied Sciences, Germany
